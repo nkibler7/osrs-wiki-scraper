@@ -41356,8 +41356,11 @@ npcs {
   ids: 16679
   name: "Void Siphon"
   hitpoints: 44
+  att: 1
+  str: 1
   def: 175
   mage: 300
+  range: 1
   dstab: 50
   dslash: 50
   dcrush: 50
