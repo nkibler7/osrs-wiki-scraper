@@ -133086,3 +133086,195 @@ items {
     }
   }
 }
+items {
+  key: 35084
+  value {
+    id: 35084
+    name: "Wrapping paper"
+    stat_bonuses {
+      stab_attack: -100
+      slash_attack: -100
+      crush_attack: -100
+      melee_strength: -100
+    }
+    weapon_details {
+      base_attack_speed: 4
+      combat_options {
+        name: "Pound"
+        modifiers {
+          attack_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_ACCURATE
+        }
+      }
+      combat_options {
+        name: "Pummel"
+        modifiers {
+          strength_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_AGGRESSIVE
+        }
+      }
+      combat_options {
+        name: "Block"
+        modifiers {
+          defence_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_DEFENSIVE
+        }
+      }
+    }
+  }
+}
+items {
+  key: 35086
+  value {
+    id: 35086
+    name: "Wrapping paper"
+    stat_bonuses {
+      stab_attack: -100
+      slash_attack: -100
+      crush_attack: -100
+      melee_strength: -100
+    }
+    weapon_details {
+      base_attack_speed: 4
+      combat_options {
+        name: "Pound"
+        modifiers {
+          attack_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_ACCURATE
+        }
+      }
+      combat_options {
+        name: "Pummel"
+        modifiers {
+          strength_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_AGGRESSIVE
+        }
+      }
+      combat_options {
+        name: "Block"
+        modifiers {
+          defence_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_DEFENSIVE
+        }
+      }
+    }
+  }
+}
+items {
+  key: 35088
+  value {
+    id: 35088
+    name: "Wrapping paper"
+    stat_bonuses {
+      stab_attack: -100
+      slash_attack: -100
+      crush_attack: -100
+      melee_strength: -100
+    }
+    weapon_details {
+      base_attack_speed: 4
+      combat_options {
+        name: "Pound"
+        modifiers {
+          attack_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_ACCURATE
+        }
+      }
+      combat_options {
+        name: "Pummel"
+        modifiers {
+          strength_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_AGGRESSIVE
+        }
+      }
+      combat_options {
+        name: "Block"
+        modifiers {
+          defence_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_DEFENSIVE
+        }
+      }
+    }
+  }
+}
+items {
+  key: 35090
+  value {
+    id: 35090
+    name: "Wrapping paper"
+    stat_bonuses {
+      stab_attack: -100
+      slash_attack: -100
+      crush_attack: -100
+      melee_strength: -100
+    }
+    weapon_details {
+      base_attack_speed: 4
+      combat_options {
+        name: "Pound"
+        modifiers {
+          attack_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_ACCURATE
+        }
+      }
+      combat_options {
+        name: "Pummel"
+        modifiers {
+          strength_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_AGGRESSIVE
+        }
+      }
+      combat_options {
+        name: "Block"
+        modifiers {
+          defence_modifier: 3
+        }
+        melee {
+          attack_style: MELEE_ATTACK_STYLE_DEFENSIVE
+        }
+      }
+    }
+  }
+}
+items {
+  key: 35092
+  value {
+    id: 35092
+    name: "Pyjama top"
+    stat_bonuses {
+    }
+    weapon_details {
+    }
+  }
+}
+items {
+  key: 35094
+  value {
+    id: 35094
+    name: "Pyjama bottoms"
+    stat_bonuses {
+    }
+  }
+}
