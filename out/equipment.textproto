@@ -14861,6 +14861,18 @@ items {
   }
 }
 items {
+  key: 3107
+  value {
+    id: 3107
+    name: "Spiked boots"
+    stat_bonuses {
+      slash_defence: 2
+      crush_defence: 2
+      melee_strength: 2
+    }
+  }
+}
+items {
   key: 3122
   value {
     id: 3122
